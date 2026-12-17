@@ -1,1 +1,1 @@
-window.SIDEBAR_ITEMS = {"macro":["and","or"],"mod":["gadgets","util_cs"]};
+window.SIDEBAR_ITEMS = {"macro":[["and",1],["or",1]],"mod":["gadgets","util_cs"]};
